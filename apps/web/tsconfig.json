@@ -34,7 +34,8 @@
     "**/*.ts",
     "**/*.tsx",
     "**/*.mjs",
-    ".next/types/**/*.ts"
+    ".next/types/**/*.ts",
+    "prettier.config.js"
   ],
   "exclude": ["node_modules"]
 }
